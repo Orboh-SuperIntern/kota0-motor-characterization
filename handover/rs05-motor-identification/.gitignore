@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 報告書・まとめ（リポジトリには入れない。元のフォルダで管理）
+*.docx
+*.xlsx
+*.zip
+*.pdf
+メール文_*.txt
+
+# Office の一時ファイル
+~$*
