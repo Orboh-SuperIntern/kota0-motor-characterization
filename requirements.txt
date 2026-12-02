@@ -1,0 +1,15 @@
+# RS05 モータ同定（トルク実験）で使う Python ライブラリ
+# 動作確認: Python 3.14 / Windows 11（2026-12）
+#   pip install -r requirements.txt
+
+pyserial==3.5          # USB-CAN アダプタ（COM8）、DYN-200（COM9）との通信
+python-can==4.6.1      # CAN フレームの扱い（robstride_usbcan.py）
+numpy==2.5.5
+scipy==1.18.1          # 第3部の当てはめ（least_squares）
+matplotlib==3.11.2     # グラフ
+openpyxl==3.1.5        # Excel のまとめ
+tqdm==4.70.1           # RobStride 公式ライブラリが使う
+
+# RobStride 公式 Python ライブラリ（GitHub: RobStride/Python_Sample）。動作確認したコミットに固定
+# （zip で取るので Git は不要）
+robstride-dynamics @ https://github.com/RobStride/Python_Sample/archive/cbf977e56c842d57a65f3f17c1b1ecaef002c424.zip
